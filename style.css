@@ -1,0 +1,284 @@
+:root{--bg:#090608;--ink:#fffaf7;--muted:#d2c4c6;--wine:#63122a;--hot:#b36b7d;--gold:#c6ad8b;--edge:rgba(255,221,225,.16)}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;min-width:320px;color:var(--ink);font-family:Montserrat,Arial,sans-serif;background:radial-gradient(ellipse 410px 680px at 50% 380px,rgba(108,13,38,.46),transparent 77%),radial-gradient(ellipse 600px 260px at 50% 92%,rgba(89,10,28,.42),transparent 75%),#090608;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.ambient{position:absolute;inset:0 0 auto;height:100%;max-height:2400px;pointer-events:none;overflow:hidden;background-image:radial-gradient(circle at 11% 17%,#b8496070 0 2px,transparent 3px),radial-gradient(circle at 81% 9%,#b8496088 0 2px,transparent 3px),radial-gradient(circle at 74% 34%,#b8496066 0 1px,transparent 2px),radial-gradient(circle at 17% 57%,#b8496077 0 2px,transparent 3px),radial-gradient(circle at 89% 73%,#b8496066 0 2px,transparent 3px)}
+.wrap{position:relative;width:min(100% - 32px,460px);margin:auto;padding-bottom:54px}
+.hero{text-align:center;position:relative;padding-top:23px;height:685px}
+.brand{display:block;position:relative;z-index:2;width:78px;height:78px;object-fit:contain;margin:0 auto 1px;filter:drop-shadow(0 2px 9px #0008)}
+.brand-tag{position:relative;z-index:2;margin:0;color:#e4d5d4;font-size:9px;font-weight:700;letter-spacing:.26em;white-space:nowrap}.brand-tag span{color:var(--gold);margin:0 2px}
+.hero-photo{position:absolute;z-index:0;top:93px;left:50%;transform:translateX(-50%);width:590px;height:548px;background:url('assets/claudia-retrato.jpg') center bottom/auto 140% no-repeat;filter:contrast(1.16) saturate(.84) brightness(.88);-webkit-mask-image:radial-gradient(ellipse 48% 53% at 50% 48%,#000 30%,transparent 95%);mask-image:radial-gradient(ellipse 48% 53% at 50% 48%,#000 30%,transparent 95%)}
+.hero:before{content:"";position:absolute;z-index:1;left:-28%;right:-28%;top:245px;height:490px;background:linear-gradient(transparent 22%,rgba(8,4,7,.12) 46%,#090608 98%);pointer-events:none}
+.hero h1{position:absolute;z-index:2;top:554px;left:50%;transform:translateX(-50%);width:700px;max-width:calc(100vw - 24px);margin:0;font-size:clamp(31px,5.1vw,45px);line-height:1.04;font-weight:900;letter-spacing:-.035em;text-transform:uppercase;text-shadow:0 4px 22px #0009}
+.hero-sub{position:absolute;z-index:2;top:663px;left:0;width:100%;display:flex;align-items:center;justify-content:center;gap:11px;margin:0;color:#d8c8c8;font-size:10px;font-weight:700;letter-spacing:.24em;white-space:nowrap}.hero-sub span{height:1px;background:linear-gradient(90deg,transparent,var(--hot));flex:1}.hero-sub span:last-child{transform:rotate(180deg)}
+.links{padding-top:41px}.links h2{margin:0 auto;max-width:440px;text-align:center;font-size:25px;line-height:1.17;font-weight:800;letter-spacing:-.025em}.hairline{height:1px;width:92%;margin:29px auto 28px;background:linear-gradient(90deg,transparent,#7c2944,transparent)}
+.feature{position:relative;display:flex;overflow:hidden;min-height:205px;margin-bottom:16px;border:1px solid var(--edge);border-radius:23px;background:radial-gradient(circle at 75% 42%,#761027 0%,#35101b 42%,#20171b 100%);box-shadow:0 15px 28px #0005;isolation:isolate;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}.feature:hover,.compact:not(.soon):hover{transform:translateY(-3px);border-color:#c89aa6;box-shadow:0 20px 36px #0009}.feature-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;width:66%;padding:19px 0 17px 19px;text-align:left}.kicker{color:#ead7d7;font-size:10px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.kicker:before{content:"";display:inline-block;width:14px;height:2px;background:#d18c9d;margin:0 9px 3px 0}.feature strong{display:block;margin:11px 0 8px;font-size:18px;line-height:1.14;letter-spacing:-.04em;font-weight:900}.feature em{font-style:normal;color:#d693a4}.description{font-size:12px;line-height:1.4;color:#e1d7d6;font-weight:500}.pill{display:inline-flex;align-items:center;justify-content:space-between;gap:16px;min-height:40px;margin-top:auto;padding:4px 5px 4px 14px;border:1px solid #f3d3dc6b;border-radius:12px;background:linear-gradient(125deg,#ffffff24,#ffffff0d);box-shadow:inset 0 1px 0 #ffffff35;font-size:11px;font-weight:800;line-height:1.1}.pill b,.compact-action b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#b56f82,#752740);box-shadow:0 3px 12px #d3637866;font-size:19px;font-weight:600;line-height:1}
+.feature-photo{position:absolute;z-index:1;bottom:0;right:0;width:47%;height:100%;background-position:center;background-size:cover;filter:saturate(.8)}.feature-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#35101b 0%,transparent 43%),linear-gradient(0deg,#13070c2c,transparent 55%)}.portrait{background-image:url('assets/claudia-retrato.jpg');background-position:center 34%}.family{left:0;right:auto;width:48%;background-image:url('assets/familia.jpg');background-position:center 52%}.family:after{background:linear-gradient(270deg,#23151b 0%,transparent 75%),linear-gradient(0deg,#150b1088,transparent 70%)}.feature-two{background:radial-gradient(circle at 17% 48%,#64253b,#21171b 65%)}.feature-two .feature-copy{margin-left:auto;width:58%;padding:18px 17px 16px 0}.feature-two strong{font-size:17px}.feature-three{background:radial-gradient(circle at 80% 55%,#75243b,#22151a 65%)}.office{background-image:url('assets/claudia-consultorio.jpg');background-position:48% 35%}.feature-three strong{font-size:18px}
+.compact{position:relative;display:flex;align-items:center;gap:11px;min-height:90px;margin-bottom:15px;padding:15px 15px 15px 18px;border-radius:22px;border:1px solid var(--edge);background:linear-gradient(112deg,#381921,#631329 78%,#230c16);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}.compact-icon{display:grid;place-items:center;flex:none;width:52px;height:52px;border:1px solid #ffffff3d;border-radius:16px;background:#ffffff13;box-shadow:inset 0 1px 0 #ffffff22}.compact-icon svg,.socials svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.compact-copy{display:flex;flex-direction:column;min-width:0}.compact-copy small{font-size:9px;letter-spacing:.15em;font-weight:800;color:#dac5cb}.compact-copy strong{margin-top:3px;font-size:16px;line-height:1.1;font-weight:900;white-space:nowrap;letter-spacing:-.025em}.compact-copy>span{margin-top:4px;color:#e0d4d5;font-size:11px;line-height:1.25}.compact-action{display:inline-flex;align-items:center;gap:8px;flex:none;margin-left:auto;padding:3px 3px 3px 10px;border-radius:10px;border:1px solid #ffffff51;background:#ffffff16;box-shadow:inset 0 1px 0 #ffffff26;font-size:10px;font-weight:800;white-space:nowrap}.compact-action b{width:29px;height:29px;font-size:17px}.website{background:linear-gradient(110deg,#262023,#351a25)}.website .compact-copy strong{font-size:15px}.soon{opacity:.64;background:repeating-linear-gradient(135deg,#ffffff08 0 2px,transparent 2px 9px),#21151a}.soon-label{margin-left:auto;border:1px dashed #ffffff59;padding:9px;border-radius:10px;color:#eadfe0;font-size:10px;font-weight:700;white-space:nowrap}
+.socials{display:flex;justify-content:center;gap:12px;margin:29px 0 22px}.socials a{display:grid;place-items:center;width:45px;height:45px;border:1px solid #ffffff2b;border-radius:14px;background:#ffffff0d;transition:background .2s,transform .2s}.socials a:hover{background:#8a3d53;transform:translateY(-2px)}.socials svg{width:21px;height:21px}.socials .dot{fill:currentColor;stroke:none}
+footer{text-align:center;color:#d6cbcb;font-size:11px;line-height:1.6}footer img{object-fit:contain;display:block;margin:0 auto 10px}footer p{margin:2px 0}footer strong{color:var(--ink)}
+@media(max-width:520px){.wrap{width:calc(100% - 32px);padding-bottom:50px}.hero{height:605px;padding-top:24px}.brand{width:70px;height:70px}.brand-tag{font-size:7.8px;letter-spacing:.19em}.hero-photo{top:93px;width:430px;height:490px;background-size:auto 140%}.hero:before{top:215px;height:415px}.hero h1{top:474px;width:100%;font-size:clamp(30px,9.1vw,39px)}.hero-sub{top:566px;font-size:8px;letter-spacing:.16em;gap:6px}.links{padding-top:40px}.links h2{font-size:24px}.feature{min-height:216px}.feature-copy{width:65%;padding:17px 0 15px 17px}.feature strong{font-size:17px}.feature-three strong{font-size:17px}.feature-two .feature-copy{width:55%;padding:18px 14px 15px 0}.feature-two strong{font-size:15px}.feature-two .description{font-size:11px}.feature-two .pill{padding-left:8px;font-size:10px;gap:5px}.compact{min-height:99px;flex-wrap:wrap;gap:9px}.compact-icon{width:46px;height:46px}.compact-copy strong{font-size:14px}.compact-action{margin-left:auto}.contact .compact-action{margin:3px 0 0 55px}.website .compact-copy strong{font-size:14px}.soon .compact-copy strong{font-size:13px}.soon-label{margin:2px 0 0 55px}.description{font-size:11px}}
+@media(max-width:355px){.brand-tag{font-size:6.8px}.hero h1{font-size:30px}.feature strong{font-size:15px}.feature-two strong{font-size:14px}.feature-copy{width:68%}.compact-copy strong{font-size:12px}.website .compact-copy strong{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature,.compact,.socials a{transition:none}}
+
+/* Identidade visual da Dra. Cláudia: lilás acinzentado, creme e dourado. */
+:root{--bg:#f5f3f2;--ink:#433947;--muted:#6d6070;--wine:#6d6070;--hot:#9a774d;--gold:#9a774d;--edge:#d9d2c4}
+html{background:var(--bg)}
+body{color:var(--ink);background:radial-gradient(ellipse 480px 590px at 50% 290px,#e4dfe7 0%,transparent 78%),linear-gradient(180deg,#f5f3f2,#faf8f4 52%,#f5f3f2)}
+.ambient{background-image:radial-gradient(circle at 11% 17%,#9a774d33 0 2px,transparent 3px),radial-gradient(circle at 81% 9%,#6d607033 0 2px,transparent 3px);opacity:.5}
+.wrap{width:min(100% - 32px,490px)}
+.hero{height:660px;padding-top:25px}
+.brand{width:76px;height:76px;filter:none}
+.brand-tag{color:#716476}.brand-tag span{color:var(--gold)}
+.hero-photo{top:105px;width:520px;height:500px;background-image:url('assets/retrato-sofa.jpg');background-size:cover;background-position:center 31%;filter:none;-webkit-mask-image:linear-gradient(#000 0 78%,transparent);mask-image:linear-gradient(#000 0 78%);border-radius:220px 220px 35px 35px}
+.hero:before{top:420px;height:230px;background:linear-gradient(transparent,#f5f3f2 90%)}
+.hero h1{top:523px;width:100%;max-width:100%;font-size:clamp(31px,7vw,42px);color:#493f4e;text-shadow:0 2px 12px #fff,0 0 25px #fff}
+.hero-sub{top:620px;color:#766778}.hero-sub span{background:linear-gradient(90deg,transparent,#9a774d)}
+.links{padding-top:33px}.links h2{color:#4b4150;font-size:24px}.hairline{background:linear-gradient(90deg,transparent,#9a774d,transparent)}
+.feature{min-height:226px;border:1px solid #eee9e3;border-radius:22px;background:#554b5c;box-shadow:0 12px 26px #4e425329}
+.feature:hover,.compact:not(.soon):hover{border-color:#bba888;box-shadow:0 18px 34px #4e42533a}
+.feature:focus-visible,.compact:focus-visible,.socials a:focus-visible{outline:3px solid #9a774d;outline-offset:3px}
+.feature-copy{width:66%;min-height:226px;padding:21px 0 18px 20px;color:#fff}
+.kicker{color:#e8d6b8}.kicker:before{background:#c6ad8b}
+.feature strong{font-size:18px;margin:16px 0 8px}.feature em{color:#ead2a9}.description{color:#f3eff0;font-size:11.5px}
+.pill{border-color:#e5d9c4a3;background:#ffffff1f}.pill b,.compact-action b{background:linear-gradient(135deg,#d2bd93,#9a774d);color:#342b39;box-shadow:none}
+.feature-photo{width:62%;filter:none}.feature-photo:after{background:linear-gradient(90deg,#554b5c 0%,#554b5cdb 28%,transparent 86%)}
+.portrait{background-image:url('assets/consulta-paciente.jpg');background-position:41% 35%}
+.feature-two{background:#5d5262}.family{width:63%;background-image:url('assets/atendimento-domiciliar.jpg');background-position:60% 48%}.family:after{background:linear-gradient(270deg,#5d5262 0%,#5d5262e6 31%,transparent 88%)}
+.feature-two .feature-copy{width:60%;min-height:226px;padding:21px 17px 18px 0}.feature-two strong{font-size:17px}
+.feature-three{background:#5c5061}.office{background-image:url('assets/retrato-alternativo.jpg');background-position:53% 35%}.office:after{background:linear-gradient(90deg,#5c5061 0%,#5c5061dc 30%,transparent 88%)}
+.feature-four{background:#5f5262}.home{background-image:url('assets/atendimento-proximo.jpg');background-position:61% 42%}.home:after{background:linear-gradient(90deg,#5f5262 0%,#5f5262e0 32%,transparent 88%)}
+.moments{text-align:center;margin:33px 0 28px}.moments-label{margin:0;color:#9a774d;font-size:9px;letter-spacing:.2em;font-weight:800}.moments h3{max-width:360px;margin:7px auto 18px;color:#4b4150;font-size:21px;line-height:1.2;letter-spacing:-.035em}.moments-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.moments-grid img{display:block;width:100%;height:165px;object-fit:cover;border-radius:16px;box-shadow:0 10px 20px #4e425326}.moments-grid img:first-child{object-position:27% 41%}.moments-grid img:last-child{object-position:30% 36%}
+.compact{background:#fffdf8;border-color:#d9d2c4;box-shadow:0 5px 16px #4e425314}.contact{background:#e8e1e8}.compact-icon{background:#6d6070;color:#fff;border:0;box-shadow:none}.compact-copy small{color:#9a774d}.compact-copy strong{color:#4a4050}.compact-copy>span{color:#766a78}.compact-action{color:#54495b;background:#ffffffac;border-color:#d5c6d0}.website{background:#fffdf8}.soon{opacity:1;background:#f4efe9}.soon .compact-icon{background:#b5a6b5}.soon-label{color:#807384;border-color:#b8acb9}
+.socials a{background:#fffdf9;color:#54495b;border-color:#cfc5d0}.socials a:hover{background:#e4dce4}footer{color:#877b88}footer strong{color:#4b4150}
+@media(max-width:520px){.wrap{width:calc(100% - 26px)}.hero{height:610px}.hero-photo{top:103px;width:100%;height:450px;background-size:cover;background-position:center 27%}.hero:before{top:390px;height:210px}.hero h1{top:487px;font-size:clamp(29px,8.4vw,38px)}.hero-sub{top:574px}.links{padding-top:26px}.feature,.feature-copy,.feature-two .feature-copy{min-height:220px}.feature-copy{width:67%;padding:18px 0 16px 17px}.feature strong,.feature-three strong{font-size:16px;margin:13px 0 6px}.feature-two .feature-copy{width:59%;padding:18px 13px 16px 0}.feature-two strong{font-size:15px}.feature-photo{width:65%}.family{width:65%}.kicker{font-size:8px}.description{font-size:10.5px}.pill{font-size:10px;gap:7px;padding-left:9px}.moments-grid img{height:142px}}
+@media(max-width:355px){.hero h1{font-size:29px}.feature strong{font-size:15px}.feature-two strong{font-size:14px}.feature-copy{width:70%}.feature-two .feature-copy{width:62%}}
+.brand,footer img{filter:brightness(0) saturate(100%);opacity:.72}
+.hero:before{left:0;right:0}
+
+/* Mesma família tipográfica da página principal. */
+body,.brand-tag,.hero h1,.hero-sub,.links h2,.kicker,.feature strong,.description,.pill,.compact-copy,.compact-action,.moments,.soon-label,footer{font-family:Poppins,system-ui,sans-serif}
+.feature strong{letter-spacing:-.035em}
+@media(max-width:520px){
+  .hero-photo{max-width:430px;left:50%;transform:translateX(-50%)}
+  .hero h1{line-height:1.08;letter-spacing:-.045em}
+  .feature{min-height:236px}
+  .feature-copy,.feature-two .feature-copy{min-height:236px}
+  .feature strong,.feature-three strong{line-height:1.2}
+  .description{line-height:1.45}
+  .compact{padding:14px;gap:10px}
+  .compact-copy{flex:1 1 170px}
+  .compact-action{margin-left:55px}
+  .moments-grid img{object-fit:cover}
+}
+@media(max-width:390px){
+  .wrap{width:calc(100% - 22px)}
+  .hero{height:560px}
+  .hero-photo{top:99px;height:410px}
+  .hero:before{top:360px;height:190px}
+  .hero h1{top:450px;font-size:clamp(27px,8.6vw,33px)}
+  .hero-sub{top:533px;font-size:7px;letter-spacing:.12em}
+  .links{padding-top:27px}.links h2{font-size:21px}
+  .feature,.feature-copy,.feature-two .feature-copy{min-height:250px}
+  .feature-copy{width:72%;padding:18px 0 16px 15px}
+  .feature-two .feature-copy{width:65%;padding:18px 12px 16px 0}
+  .feature strong,.feature-three strong{font-size:15px;margin:13px 0 7px}
+  .feature-two strong{font-size:14px}
+  .feature-photo{width:67%}.family{width:67%}
+  .kicker{font-size:7px;letter-spacing:.12em}
+  .description{font-size:10px}
+  .pill{min-height:37px;font-size:9px;padding-left:8px;gap:6px}
+  .pill b{width:27px;height:27px}
+  .moments h3{font-size:19px}.moments-grid img{height:128px}
+  .compact-copy strong{white-space:normal}
+}
+@media(max-width:340px){
+  .hero h1{font-size:27px}
+  .feature-copy{width:76%}
+  .feature-two .feature-copy{width:68%}
+  .feature strong,.feature-three strong{font-size:14px}
+  .feature-two strong{font-size:13px}
+  .compact-action{margin-left:0}
+  .soon-label{margin-left:0}
+}
+
+/* Topo: logo, retrato e nome com espaços próprios em todas as larguras. */
+.hero{display:flex;flex-direction:column;align-items:center;height:auto;padding-top:26px}
+.brand{margin:0 auto;width:76px;height:76px}
+.brand-tag{margin:8px 0 18px;white-space:normal;line-height:1.5;color:#6d6070}
+.hero-photo{position:relative;top:auto;left:auto;transform:none;width:100%;max-width:490px;height:470px;flex:none;border-radius:220px 220px 26px 26px;background-size:cover;background-position:center 31%;-webkit-mask-image:none;mask-image:none;overflow:hidden;box-shadow:0 14px 35px #40354724}
+.hero:before{display:none}
+.hero h1{position:relative;top:auto;left:auto;transform:none;width:100%;max-width:100%;margin:22px 0 11px;font-size:clamp(31px,6vw,41px);line-height:1.08;text-shadow:none}
+.hero-sub{position:relative;top:auto;left:auto;width:100%;margin:0;color:#6d6070}
+.links{padding-top:35px}
+@media(max-width:520px){
+  .hero{height:auto;padding-top:22px}
+  .hero-photo{top:auto;left:auto;transform:none;max-width:430px;height:min(115vw,440px);background-position:center 29%}
+  .hero h1{top:auto;font-size:clamp(29px,8vw,37px);margin:19px 0 10px}
+  .hero-sub{top:auto;font-size:8px;letter-spacing:.14em}
+  .links{padding-top:33px}
+}
+@media(max-width:390px){
+  .hero{height:auto}
+  .hero-photo{top:auto;height:108vw;max-height:410px}
+  .hero h1{top:auto;font-size:clamp(27px,8.4vw,32px)}
+  .hero-sub{top:auto;font-size:7px}
+  .links{padding-top:31px}
+}
+
+/* Retrato recortado e enquadramento dos cards. */
+.hero-photo{height:540px;max-width:490px;border-radius:0;box-shadow:none;overflow:visible;background-image:url('assets/claudia-cutout.png'),radial-gradient(ellipse 55% 50% at 50% 55%,#d9cfdf 0%,#eae5eb 55%,transparent 82%);background-size:contain,100% 100%;background-position:center bottom,center;background-repeat:no-repeat}
+.kicker{font-weight:500;letter-spacing:.18em;text-transform:uppercase}
+.kicker:before{display:none}
+.feature-one .feature-copy{width:56%}
+.feature-one strong{font-size:17px}
+.portrait{width:54%;background-position:44% 10%}
+.portrait:after{background:linear-gradient(90deg,#554b5c 0%,#554b5caa 16%,transparent 58%)}
+.family{width:53%;background-position:58% 4%}
+.family:after{background:linear-gradient(270deg,#5d5262 0%,#5d5262db 16%,transparent 52%)}
+.feature-two .feature-copy{width:56%}
+.office{background-position:53% 0%}
+.home{background-position:61% 24%}
+@media(max-width:520px){
+  .hero-photo{height:470px;max-width:430px;background-size:contain,100% 100%}
+  .feature-one .feature-copy{width:59%}
+  .feature-one strong{font-size:15px}
+  .portrait{width:55%}
+  .family{width:54%}
+  .feature-two .feature-copy{width:55%}
+}
+@media(max-width:390px){
+  .hero-photo{height:112vw;max-height:440px}
+  .feature-one .feature-copy{width:61%}
+  .feature-one strong{font-size:14px}
+  .kicker{font-size:7px;letter-spacing:.12em}
+  .family{width:52%}
+  .feature-two .feature-copy{width:56%}
+}
+.hero-photo{background-size:auto 112%,100% 100%;background-position:center top,center}
+
+/* Retrato recortado com brilho dourado (fundo transparente), no estilo da JMD. */
+.hero-photo{background:url('assets/claudia-dourado.png') center bottom/contain no-repeat;background-image:image-set(url('assets/claudia-dourado.webp') type('image/webp'),url('assets/claudia-dourado.png') type('image/png'));border-radius:0;box-shadow:none;overflow:visible}
+@media(max-width:520px){.hero-photo{background-position:center bottom;background-size:contain}}
+
+/* ===== Dourado + brilhos (inspirado na bio da JMD) ===== */
+:root{--g1:#f6e3a8;--g2:#d9b25f;--g3:#a8803e;--g4:#7a5a26;--ease:cubic-bezier(.22,1,.36,1)}
+html{overflow-x:clip}
+body{background:radial-gradient(ellipse 620px 640px at 50% 330px,#f3dfa94d 0%,#e9d3a01f 45%,transparent 75%),radial-gradient(ellipse 900px 500px at 50% 0,#efe2c255,transparent 70%),linear-gradient(180deg,#f7f3ec,#fbf8f2 52%,#f5f1ea)}
+.ambient{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.9;background-image:radial-gradient(circle at 12% 18%,#d9b25f88 0 1.5px,transparent 2.5px),radial-gradient(circle at 84% 11%,#d9b25f77 0 1.5px,transparent 2.5px),radial-gradient(circle at 92% 46%,#d9b25f66 0 1px,transparent 2px),radial-gradient(circle at 6% 58%,#d9b25f66 0 1px,transparent 2px),radial-gradient(circle at 75% 78%,#d9b25f55 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 88%,#d9b25f55 0 1px,transparent 2px);animation:flicker 4s ease-in-out infinite}
+.wrap{position:relative;z-index:1}
+
+/* topo */
+.brand-tag span{display:inline-block;color:var(--g2);animation:flicker 2.4s ease-in-out infinite}
+.hero-photo{isolation:isolate}
+.hero-photo:before,.hero-photo:after{content:"";position:absolute;left:50%;top:46%;z-index:-1;pointer-events:none;aspect-ratio:1/1;transform:translate(-50%,-50%)}
+.hero-photo:before{width:150%;background:conic-gradient(from 0deg,transparent 0 6%,#d9b25f55 11%,transparent 17% 38%,#e8c77a44 44%,transparent 51% 72%,#d9b25f4d 78%,transparent 85%);-webkit-mask-image:radial-gradient(circle,#000 0,transparent 60%);mask-image:radial-gradient(circle,#000 0,transparent 60%);animation:spin 48s linear infinite}
+.hero-photo:after{width:92%;background:radial-gradient(circle,#f1d28acc,#e4bd6a33 55%,transparent 70%);filter:blur(12px);animation:breathe 7s ease-in-out infinite}
+.hero h1{background:linear-gradient(100deg,#4b3a2a 0%,#7a5a26 30%,#d9b25f 45%,#f6e3a8 50%,#d9b25f 55%,#7a5a26 70%,#4b3a2a 100%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:sheen 7s ease-in-out infinite,nameIn 1.2s var(--ease) both}
+.hero-sub span{position:relative;overflow:hidden;background:linear-gradient(90deg,transparent,var(--g2))}
+.hero-sub span:after{content:"";position:absolute;top:0;height:100%;width:35%;background:linear-gradient(90deg,transparent,#fff,transparent);animation:travel 3.6s ease-in-out infinite}
+.hairline{position:relative;overflow:hidden;background:linear-gradient(90deg,transparent,var(--g2),transparent)}
+.hairline:after{content:"";position:absolute;top:0;height:100%;width:30%;background:linear-gradient(90deg,transparent,#fff,transparent);animation:travel 4.2s ease-in-out infinite}
+.links h2 em,.moments-label{color:var(--g3)}
+
+/* cards: borda dourada + brilho passando */
+.feature,.compact{position:relative;isolation:isolate;border-color:transparent}
+.feature:before,.compact:not(.soon):before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.4px;z-index:4;pointer-events:none;background:linear-gradient(var(--ang,120deg),#f6e3a8,#a8803e 30%,#f1d28a 50%,#7a5a26 70%,#f6e3a8);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:.85;animation:orbit 6s linear infinite}
+.feature:after,.compact:not(.soon):after{content:"";position:absolute;inset:-10% -40%;z-index:3;pointer-events:none;background:linear-gradient(105deg,transparent 40%,#fff3d000 44%,#fff3d08c 50%,#fff3d000 56%,transparent 60%);transform:translateX(-130%);animation:sweep 5.5s var(--ease) infinite;animation-delay:calc(var(--i,0) * .8s)}
+.compact:not(.soon):after{background:linear-gradient(105deg,transparent 40%,#d9b25f00 44%,#e8c77a59 50%,#d9b25f00 56%,transparent 60%)}
+.feature{background:linear-gradient(140deg,#5a4e5f,#4a3f50 55%,#3e3443);box-shadow:0 14px 30px #4e425330,0 0 0 1px #d9b25f22,0 10px 40px -12px #d9b25f66}
+.feature-two{background:linear-gradient(220deg,#5f5364,#4a3f50 60%,#3f3545)}
+.feature:hover{box-shadow:0 20px 40px #4e425340,0 0 34px -4px #e4bd6a99}
+.compact:not(.soon):hover{box-shadow:0 14px 30px #4e425324,0 0 26px -6px #e4bd6a99}
+.feature:hover:after,.compact:not(.soon):hover:after{animation-duration:1.6s;animation-delay:0s}
+.feature em{background:linear-gradient(100deg,#f1d28a,#fff1c9 50%,#e0b765);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.kicker{color:#f1d9a6}.kicker:before{background:linear-gradient(90deg,#f6e3a8,#d9b25f)}
+.pill{border-color:#e8c77a99;background:linear-gradient(125deg,#ffffff26,#d9b25f1f)}
+.pill b,.compact-action b{position:relative;background:linear-gradient(135deg,#f6e3a8,#d9b25f 45%,#a8803e);color:#3a2e22;box-shadow:0 3px 14px #d9b25f66}
+.pill b:after,.compact.contact .compact-action b:after{content:"";position:absolute;inset:-1px;border-radius:9px;border:1px solid #e8c77a;animation:ping 2.2s ease-out infinite}
+.compact-icon{background:linear-gradient(135deg,#7b6b80,#5a4e5f);box-shadow:inset 0 0 0 1px #e8c77a66,0 4px 14px #d9b25f40}
+.compact-copy small{color:var(--g3)}
+.soon small{animation:flicker 2.6s ease-in-out infinite}
+.moments-grid img{border:1.5px solid #e8c77a99;box-shadow:0 10px 24px #4e425326,0 0 22px -8px #d9b25f88}
+.socials a{border-color:#e8c77a99;box-shadow:0 4px 14px #d9b25f2e}
+.socials a:hover{background:linear-gradient(135deg,#f6e3a8,#d9b25f);color:#3a2e22}
+.brand,footer img{filter:brightness(0) saturate(100%) invert(48%) sepia(42%) saturate(560%) hue-rotate(5deg) brightness(88%);opacity:.95}
+
+/* ordem dos brilhos */
+.feature-one{--i:0}.feature-two{--i:1}.feature-three{--i:2}.feature-four{--i:3}.contact{--i:4}.website{--i:5}
+
+/* entrada suave */
+.hero>*,.links>*{animation:rise .9s var(--ease) backwards}
+.hero .hero-photo{animation-delay:.1s}.links>*:nth-child(3){animation-delay:.15s}.links>*:nth-child(4){animation-delay:.25s}.links>*:nth-child(5){animation-delay:.35s}.links>*:nth-child(6){animation-delay:.45s}
+.hero h1{animation:sheen 7s ease-in-out infinite,nameIn 1.2s var(--ease) both}
+
+@property --ang{syntax:'<angle>';inherits:false;initial-value:120deg}
+@keyframes orbit{to{--ang:480deg}}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(.95);opacity:.8}50%{transform:translate(-50%,-50%) scale(1.06);opacity:1}}
+@keyframes sheen{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes sweep{0%,62%,100%{transform:translateX(-130%)}82%{transform:translateX(130%)}}
+@keyframes travel{0%{left:-35%}100%{left:100%}}
+@keyframes ping{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+@keyframes flicker{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes nameIn{0%{letter-spacing:.12em;opacity:0;filter:blur(10px)}100%{opacity:1;filter:none}}
+@keyframes rise{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,:before,:after{animation:none!important;transition:none!important}}
+
+/* Hero: só o brilho dourado da própria foto, em volta dela. */
+.hero-photo:before,.hero-photo:after{content:none;display:none}
+
+/* Fotos dos cards: sem véu escuro, fundindo suave com o card. */
+.feature-photo{filter:saturate(1.05) brightness(1.04) contrast(1.02);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#0006 18%,#000 46%);mask-image:linear-gradient(90deg,transparent 0%,#0006 18%,#000 46%)}
+.feature-photo:after,.family:after,.office:after,.home:after{content:none;background:none}
+.family{-webkit-mask-image:linear-gradient(270deg,transparent 0%,#0006 18%,#000 46%);mask-image:linear-gradient(270deg,transparent 0%,#0006 18%,#000 46%)}
+.feature,.feature-two,.feature-three,.feature-four{background:linear-gradient(120deg,#5b4f60,#4d4253)}
+.feature-copy{text-shadow:0 1px 10px #3a2f3f66}
+
+/* Fontes mais finas. */
+.hero h1{font-weight:700;letter-spacing:-.025em}
+.links h2{font-weight:600}
+.moments h3{font-weight:600}
+.feature strong,.feature-two strong,.feature-three strong{font-weight:600;letter-spacing:-.02em}
+.kicker,.compact-copy small,.moments-label{font-weight:600}
+.pill,.compact-action,.soon-label{font-weight:600}
+.compact-copy strong{font-weight:600;letter-spacing:-.01em}
+.description,.compact-copy>span{font-weight:400}
+.brand-tag,.hero-sub{font-weight:600}
+
+/* Hero escondida: a bio começa direto nos links. Para voltar, apague este bloco. */
+.hero{display:none}
+.links{padding-top:44px}
+
+/* Brilhos mais lentos. */
+.feature:after,.compact:not(.soon):after{animation:sweep 11s cubic-bezier(.45,0,.25,1) infinite;animation-delay:calc(var(--i,0) * 1.6s)}
+.feature:before,.compact:not(.soon):before{animation-duration:16s}
+.feature:hover:after,.compact:not(.soon):hover:after{animation-duration:3.5s;animation-delay:0s}
+.feature-ebook{--i:3.5}
+
+/* Card do PDF (R$ 67). */
+.feature-ebook{background:radial-gradient(circle at 80% 45%,#6c5a52 0%,#4d4253 55%,#3f3545 100%);min-height:250px}
+.feature-ebook .feature-copy{width:60%;min-height:250px}
+.feature-ebook strong{font-size:19px}
+.price{display:flex;align-items:baseline;gap:3px;margin:12px 0 12px;font-size:34px;font-weight:700;line-height:1;letter-spacing:-.03em;background:linear-gradient(100deg,#f1d28a,#fff1c9 50%,#e0b765);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.price small{font-size:15px;font-weight:600}
+.price span{margin-left:8px;font-size:10px;font-weight:500;letter-spacing:.04em;-webkit-text-fill-color:#e9dfe0}
+.ebook{position:absolute;z-index:1;right:6%;top:50%;transform:translateY(-50%);perspective:800px}
+.ebook-cover{position:relative;display:flex;flex-direction:column;width:128px;height:178px;padding:14px 12px 12px;border-radius:4px 10px 10px 4px;background:linear-gradient(160deg,#fbf6ea,#efe3c8);color:#4b3f4f;box-shadow:inset 6px 0 0 #d9b25f,inset 8px 0 6px -2px #0002,0 18px 30px #0007,0 0 40px -6px #e4bd6aaa;transform:rotateY(-16deg) rotateZ(2deg);animation:float 6s ease-in-out infinite;overflow:hidden}
+.ebook-cover:after{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 42%,#fff9 50%,transparent 58%);transform:translateX(-130%);animation:sweep 11s cubic-bezier(.45,0,.25,1) infinite;animation-delay:4s}
+.ebook-tag{align-self:flex-end;padding:2px 6px;border-radius:5px;background:#4b3f4f;color:#f1d28a;font-size:8px;font-weight:700;letter-spacing:.12em}
+.ebook-num{margin-top:6px;font-size:44px;font-weight:700;line-height:.9;letter-spacing:-.04em;background:linear-gradient(160deg,#a8803e,#d9b25f 50%,#7a5a26);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ebook-title{margin-top:4px;font-size:10.5px;font-weight:500;line-height:1.2}
+.ebook-title b{display:block;font-size:15px;font-weight:700;color:#4b3f4f}
+.ebook-line{height:1px;margin:auto 0 6px;background:linear-gradient(90deg,#d9b25f,transparent)}
+.ebook-author{font-size:7.5px;font-weight:600;line-height:1.3;letter-spacing:.02em}
+.ebook-author i{font-style:normal;color:#9a774d;font-weight:500}
+@keyframes float{0%,100%{transform:rotateY(-16deg) rotateZ(2deg) translateY(0)}50%{transform:rotateY(-16deg) rotateZ(2deg) translateY(-7px)}}
+@media(max-width:520px){.feature-ebook .feature-copy{width:62%}.ebook{right:3%}.ebook-cover{width:104px;height:146px;padding:11px 10px 10px}.ebook-num{font-size:36px}.ebook-title{font-size:9px}.ebook-title b{font-size:12.5px}.price{font-size:29px}.feature-ebook strong{font-size:16px}}
+@media(max-width:390px){.ebook-cover{width:92px;height:130px}.ebook-num{font-size:31px}.ebook-author{font-size:6.5px}.feature-ebook .feature-copy{width:66%}}
+@media(max-width:520px){.feature-ebook .feature-copy{width:58%}.feature-ebook .description{font-size:10px}}@media(max-width:390px){.feature-ebook .feature-copy{width:60%}}
+
+/* Ícones de Instagram/WhatsApp removidos: a bio já tem esses links. */
+.socials{display:none}
+footer{margin-top:34px}
