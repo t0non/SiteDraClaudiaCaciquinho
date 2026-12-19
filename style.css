@@ -282,3 +282,21 @@ body{background:radial-gradient(ellipse 620px 640px at 50% 330px,#f3dfa94d 0%,#e
 /* Ícones de Instagram/WhatsApp removidos: a bio já tem esses links. */
 .socials{display:none}
 footer{margin-top:34px}
+
+/* Celular: foto em cima, texto embaixo (o texto nunca fica sobre o rosto). */
+@media(max-width:600px){
+  .feature,.feature-two,.feature-three,.feature-four,.feature-ebook{flex-direction:column;min-height:0}
+  .feature-photo,.family{position:relative;order:-1;inset:auto;width:100%;height:clamp(190px,52vw,240px);flex:none;
+    -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+  .portrait{background-position:62% 30%}.family{background-position:45% 40%}.office{background-position:58% 30%}.home{background-position:62% 35%}
+  .feature-copy,.feature-two .feature-copy,.feature-ebook .feature-copy{width:100%;min-height:0;margin:-18px 0 0;padding:0 18px 18px;text-shadow:none}
+  .feature-two .feature-copy{margin-left:0}
+  .feature strong,.feature-two strong,.feature-three strong,.feature-ebook strong{font-size:19px;line-height:1.22;margin:10px 0 6px}
+  .description,.feature-two .description,.feature-ebook .description{font-size:13px;line-height:1.45}
+  .kicker{font-size:9px;letter-spacing:.16em}
+  .pill,.feature-two .pill{margin-top:16px;font-size:12px;gap:12px;padding-left:14px}
+  .ebook{position:relative;order:-1;right:auto;top:auto;transform:none;display:flex;justify-content:center;padding:22px 0 30px}
+  .ebook-cover{width:118px;height:164px}
+  .ebook-num{font-size:40px}.ebook-title{font-size:10px}.ebook-title b{font-size:14px}.ebook-author{font-size:7px}
+  .price{font-size:32px;margin:12px 0 4px}
+}
